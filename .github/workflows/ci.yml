@@ -56,7 +56,7 @@ jobs:
             - name: Set up go
               uses: actions/setup-go@v7
               with:
-                go-version: '1.23'
+                go-version: '1.26'
                 go-version-file: 'go.mod'
                 check-latest: false
                 cache-dependency-path: 'go.sum'
