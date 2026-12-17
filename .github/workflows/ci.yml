@@ -4,12 +4,13 @@
 name: CI
 on:
     push:
+        branches: [feat/matrix-docker-build]
         paths:
           - 'frontend' # for cache file unless some changes
           - 'backend'
         #   - '**'
         #   - '!.github/workflows/**'
-        branches: [feat/matrix-docker-build]
+        
 jobs:
     lint-frontend:
         runs-on: ubuntu-latest
