@@ -3,7 +3,10 @@
 
 name: CI
 on:
-    push: 
+    push:
+        # paths:
+        #   - '**'
+        #   - '!.github/workflows/**'
         branches: [feat/matrix-docker-build]
 jobs:
     lint-frontend:
