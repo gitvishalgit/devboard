@@ -1,7 +1,8 @@
 name: Go Linter
 
 on:
-  workflow_dispatch:
+  schedule:
+    - cron: '09 17 * * *'
 
 jobs:
     code-format:
