@@ -34,7 +34,7 @@ jobs:
               run: npm run test
               working-directory: frontend
               
-              
+
     lint-backend:
         runs-on: ubuntu-latest
         steps:
@@ -86,7 +86,7 @@ jobs:
             context: ./${{ matrix.folder}}
             file: ./backend/Dockerfile
             push: true
-            ags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-${{ matrix.folder}}:latest
+            ags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-${{ matrix.folder }}:latest
 
     deploy:
         needs: [lint-frontend,lint-backend,build-and-push]
