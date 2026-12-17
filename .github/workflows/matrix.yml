@@ -2,7 +2,7 @@ name: Go Linter
 
 on:
   schedule:
-    - cron: '09 17 * * *'
+    - cron: '11 17 * * *'
 
 jobs:
     code-format:
