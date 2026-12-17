@@ -23,15 +23,15 @@ jobs:
                 cache-dependency-path: 'frontend/package-lock.json'
 
             - name: Install npm packages
-              working-directory: ./frontend
+              working-directory: frontend
               run: npm ci --legacy-peer-deps
               
             - name: Run Linter
-              working-directory: ./frontend
+              working-directory: frontend
               run: npm run lint
 
             - name: Run Test
-              working-directory: ./frontend
+              working-directory: frontend
               run: npm run test
               
             
@@ -52,15 +52,15 @@ jobs:
 
             - name: Run go fmt formatter
               run: go fmt
-              working-directory: ./backend
+              working-directory: backend
               
 
             - name: Run Go vet
               run: go vet
-              working-directory: ./backend
+              working-directory: backend
 
             - name: Go Test
-              working-directory: ./backend
+              working-directory: backend
               run: go test
               
     # Adding matrix for parellel job        
