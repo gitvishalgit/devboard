@@ -8,6 +8,7 @@ on:
         paths:
           - 'frontend/**' # for cache file unless some changes
           - 'backend/**'
+          - '.github/workflows/**'
         #   - '**'
         #   - '!.github/workflows/**' # to stop temporory ci pipeline
         
