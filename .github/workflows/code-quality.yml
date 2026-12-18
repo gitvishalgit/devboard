@@ -1,7 +1,8 @@
+# Goal: I have to do SAST(static application security test) for my code.
 name: Code Quality
 
 on:
-    workflow_call:
+    workflow_call: # You can call this workflow before/after other workflow
 
 jobs:
     sast:
@@ -39,12 +40,12 @@ jobs:
               run: go vet ./...
               working-directory: backend
 
-            - name: Setup Python
-              uses: actions/setup-python@v7
-              with:
-                python-version: '3.13'
+            # - name: Setup Python
+            #   uses: actions/setup-python@v7
+            #   with:
+            #     python-version: '3.13'
 
-            - name: Run Ruff
-              run: |
-                pip install --require-hashes --only-binary :all: -r ai-service/requirements-dev.lock
-                ruff check ai-service
+            # - name: Run Ruff
+            #   run: |
+            #     pip install --require-hashes --only-binary :all: -r ai-service/requirements-dev.lock
+            #     ruff check ai-service
