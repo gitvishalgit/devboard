@@ -22,3 +22,4 @@ jobs:
     # Dockerfile Check
     Dockerfile-checks:
         uses: ./.github/workflows/docker-scans.yml
+        secrets: inherit # secrets: inherit automatically passes all available secrets from a caller workflow to a reusable workflow so you do not have to declare and map each one manually.
