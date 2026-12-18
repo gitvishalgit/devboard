@@ -34,7 +34,7 @@ jobs:
             - name: Run Trivy vulnerability scanner
               uses: aquasecurity/trivy-action@v0.36.0
               with:
-                image-ref: devboard-${{ matrix.folders }}:latest .
+                image-ref: devboard-${{ matrix.folders }}:latest
                 format: 'table'
                 exit-code: '1' # If 1 or more CRITICAL or HIGH (and fixable) vulnerabilities are found, Trivy stops and returns exit code 1, which fails the GitHub Actions job.
                 ignore-unfixed: true
