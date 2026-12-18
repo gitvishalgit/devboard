@@ -23,7 +23,7 @@ jobs:
             - name: Docker Hardened Images [Login]
               uses: docker/login-action@v4
               with:
-                # registry: dhi.io
+                registry: dhi.io
                 username: ${{ vars.DOCKERHUB_USERNAME }}
                 password: ${{ secrets.DOCKERHUB_TOKEN }}
 
