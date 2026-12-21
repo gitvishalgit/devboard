@@ -1,9 +1,8 @@
 name: Go Linter
 
 on:
-  schedule:
-    - cron: '10 12 * * *'
-
+  workflow_dispatch:
+    
 jobs:
     code-format:
         runs-on: ubuntu-latest
