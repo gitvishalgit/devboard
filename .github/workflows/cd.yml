@@ -19,6 +19,12 @@ jobs:
               with:
                 username: ${{ vars.DOCKERHUB_USERNAME }}
                 password: ${{ secrets.DOCKERHUB_TOKEN }}
+            - name: Check Docker Compose
+              run: |
+                      whoami
+                      which docker
+                      docker --version
+                      docker compose version
 
             - name: Deploy the containers with docker-compose 
               run: |
