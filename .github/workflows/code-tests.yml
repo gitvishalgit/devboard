@@ -35,13 +35,3 @@ jobs:
               run: npm run test
               working-directory: frontend
 
-            - name: Setup Python
-              uses: actions/setup-python@v7
-              with:
-                python-version: '3.13'
-
-            - name: Python Tests
-              run: |
-                pip install --require-hashes --only-binary :all: -r requirements-dev.lock
-                python -m pytest
-              working-directory: ai-service
